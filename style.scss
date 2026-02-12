@@ -1,0 +1,99 @@
+/* Цвета */
+:root {
+    --black: #000;
+    --yellow: #FFAE33;
+    --gray: #777;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--gray);
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--yellow);
+}
+
+.btn {
+    background-color: var(--black);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 40px;
+}
+
+.p2,
+.p3,
+.p4 {
+    color: var(--gray);
+}
+
+.btn2 {
+    background-color: var(--yellow);
+    color: var(--black);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.icons img {
+    margin-right: 10px;
+}
+
+/* картинка справа */
+.kartina img {
+    width: 100%;
+    height: auto;
+}
+
+/* SECTION 2 */
+.section2 {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.kartina2 {
+    margin-top: 30px;
+    width: 80%;
+}
+
+/* SECTION 3 */
+.section3 {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.brands img {
+    margin: 20px;
+}
+
+.akyl{
+    height: 50px;
+    width: 30px;
+}
